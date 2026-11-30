@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.1.2](https://github.com/cloudpunks/ansible-amazon-ssm-agent/compare/v2.1.1...v2.1.2) (2026-11-30)
+
+### Dependencies
+
+* **patch:** update dependency pipx:ansible-doctor to v8.4.5 ([#161](https://github.com/cloudpunks/ansible-amazon-ssm-agent/issues/161)) ([5c3064d](https://github.com/cloudpunks/ansible-amazon-ssm-agent/commit/5c3064d9507f74a14bc8c703f70455f1742ec821))
+* **patch:** update dependency pipx:ansible-lint to v26.11.1 ([#162](https://github.com/cloudpunks/ansible-amazon-ssm-agent/issues/162)) ([11cb034](https://github.com/cloudpunks/ansible-amazon-ssm-agent/commit/11cb034078e9616a73a201698fda665aba35196d))
+* **patch:** update dependency pipx:molecule to v26.11.1 ([#163](https://github.com/cloudpunks/ansible-amazon-ssm-agent/issues/163)) ([04afcbe](https://github.com/cloudpunks/ansible-amazon-ssm-agent/commit/04afcbee49455c56ed269ef33b9e3ab13f4dbf78))
+* **patch:** update dependency prek to v0.5.11 ([#158](https://github.com/cloudpunks/ansible-amazon-ssm-agent/issues/158)) ([dd72e47](https://github.com/cloudpunks/ansible-amazon-ssm-agent/commit/dd72e4768ae509fc04b7ac281e867e8147a6968f))
+* **patch:** update dependency prek to v0.5.12 ([#164](https://github.com/cloudpunks/ansible-amazon-ssm-agent/issues/164)) ([8d2760d](https://github.com/cloudpunks/ansible-amazon-ssm-agent/commit/8d2760dcc6f35b0c48ebce116108459f06b44794))
+* **patch:** update dependency uv to v0.13.10 ([#160](https://github.com/cloudpunks/ansible-amazon-ssm-agent/issues/160)) ([049088a](https://github.com/cloudpunks/ansible-amazon-ssm-agent/commit/049088af87221e19076cd4b493d199b511b0c833))
+* **patch:** update dependency uv to v0.13.9 ([#159](https://github.com/cloudpunks/ansible-amazon-ssm-agent/issues/159)) ([71bc958](https://github.com/cloudpunks/ansible-amazon-ssm-agent/commit/71bc958f425c660a38980f3a6d67c37682e26447))
+
 ## [2.1.1](https://github.com/cloudpunks/ansible-amazon-ssm-agent/compare/v2.1.0...v2.1.1) (2026-11-16)
 
 ### Dependencies

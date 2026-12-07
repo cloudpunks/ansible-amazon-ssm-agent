@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.1.3](https://github.com/cloudpunks/ansible-amazon-ssm-agent/compare/v2.1.2...v2.1.3) (2026-12-07)
+
+### Dependencies
+
+* **patch:** update dependency pipx:ansible-core to v2.22.1 ([#165](https://github.com/cloudpunks/ansible-amazon-ssm-agent/issues/165)) ([989d4a8](https://github.com/cloudpunks/ansible-amazon-ssm-agent/commit/989d4a884b1836589cc2d8f522f2534bd3c42cc7))
+
 ## [2.1.2](https://github.com/cloudpunks/ansible-amazon-ssm-agent/compare/v2.1.1...v2.1.2) (2026-11-30)
 
 ### Dependencies
